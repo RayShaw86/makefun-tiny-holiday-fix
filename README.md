@@ -1,8 +1,8 @@
 # Tiny Holiday — Lint Pocket Day
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![make.fun submission](https://img.shields.io/badge/make.fun-submission-green)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/RayShaw86/makefun-tiny-holiday-fix/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/RayShaw86/makefun-tiny-holiday-fix/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
 A one-line invented micro-holiday, written fresh for the make.fun
 Tiny Holiday bounty.
