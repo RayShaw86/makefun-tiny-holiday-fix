@@ -6,21 +6,20 @@
 # - Small, concrete, doable in a minute beats grand or abstract.
 # - Warmth and a picture the reader can see; do not explain the joke.
 #
-# Idea chosen: loose pocket change is the most ignored tiny thing in a
-# pocket or drawer. Giving the coins a parade turns clutter into a
-# one-minute ceremony, and marching the shiniest coin to a tip jar
-# makes the celebration generous instead of merely cute. Saluting the
-# rest keeps the ritual playful and gives it a clear ending beat.
-# Length check: the entry below is 124 characters, safely under 140.
-# Second pass: kept "parade" over "party" because marching gives the
-# coins a route and a destination, which reads as a ritual, not a pun.
-# Added a tabletop drumroll so the celebration has a sound and a start
-# cue anyone can do in seconds; trimmed "one"/"and" to keep it brisk.
+# Idea chosen: everyone has a mug they reach for without thinking.
+# Giving that mug a thank-you toast turns a daily habit into a
+# one-minute ceremony, and raising it to the window light makes
+# the celebration visible and a little theatrical.
+# The first sip is the parade; the toast is the speech.
+# Length check: the entry below stays safely under 140 characters.
+# Second pass: added a gentle clink against the saucer so the
+# holiday has a sound, not only a picture; trimmed "favorite" to
+# "best" to keep the line brisk and safely under the limit.
 import os
 
 ENTRY = (
-    "Pocket-Change Parade Day: line up your loose coins, drumroll on "
-    "the table, march the shiniest to a tip jar, salute the rest."
+    "First-Mug Toast Day: raise your best mug to the window light, "
+    "clink the saucer, thank it for every morning, sip slow."
 )
 
 
@@ -34,6 +33,7 @@ def main():
     except OSError:
         pass
     print(ENTRY)
+    print(len(ENTRY))
 
 
 if __name__ == "__main__":
